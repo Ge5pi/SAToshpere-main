@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { SITE_URL } from '../config';
 import { LANDING } from '../i18n/landing';
 import { TranslationContent } from '../i18n/translations';
 import { Locale, UtmParams } from '../types';
@@ -74,7 +75,7 @@ export function useSeoAndUtm(locale: Locale, copy: TranslationContent): UtmParam
     setMetaContent('meta[name="twitter:title"]', copy.seo.title);
     setMetaContent('meta[name="twitter:description"]', copy.seo.description);
 
-    const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
+    const canonicalUrl = `${SITE_URL}${window.location.pathname === '/index.html' ? '/' : window.location.pathname}`;
     let canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonicalLink) {
       canonicalLink = document.createElement('link');

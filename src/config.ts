@@ -17,6 +17,9 @@ export const CONTACTS: ContactsConfig = {
   email: '',
 };
 
+/** Канонический адрес сайта для SEO: sitemap, canonical, og:url. */
+export const SITE_URL = 'https://www.satosphere.site';
+
 /** ID Google Ads и метка конверсии (заявка = клик в WhatsApp). */
 export const ADS = {
   conversionId: 'AW-17664583252',
