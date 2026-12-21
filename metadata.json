@@ -1,6 +1,6 @@
 {
-  "name": "QazaqSAT — Курсы Digital SAT в Казахстане за 3 месяца",
-  "description": "Подготовка к Digital SAT для 9–11 классов в Казахстане за 3 месяца. Выход на 1450–1550+ для грантов NU и США. Запишитесь на бесплатную диагностику SAT!",
+  "name": "SATosphere — подготовка к Digital SAT онлайн",
+  "description": "Онлайн-подготовка к Digital SAT для 9–11 классов Казахстана. 5 лет практики, 2 000+ студентов. Бесплатная диагностика в WhatsApp.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

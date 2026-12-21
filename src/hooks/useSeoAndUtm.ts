@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { LANDING } from '../i18n/landing';
 import { TranslationContent } from '../i18n/translations';
 import { Locale, UtmParams } from '../types';
 
@@ -107,7 +108,7 @@ export function useSeoAndUtm(locale: Locale, copy: TranslationContent): UtmParam
         {
           '@type': 'Course',
           name: copy.seo.title,
-          description: copy.program.subtitle,
+          description: LANDING[locale].hero.subheadline,
           provider: {
             '@type': 'EducationalOrganization',
             name: 'SATosphere',
@@ -115,31 +116,15 @@ export function useSeoAndUtm(locale: Locale, copy: TranslationContent): UtmParam
           },
           educationalLevel: locale === 'ru' ? '9–11 класс' : '9–11 сынып',
           timeRequired: 'P2M',
-          offers: [
-            {
-              '@type': 'Offer',
-              name: copy.form.planNames.diagnostic,
-              price: '0',
-              priceCurrency: 'KZT',
-              availability: 'https://schema.org/InStock',
-            },
-            ...copy.pricing.tariffs.map((t) => ({
-              '@type': 'Offer',
-              name: t.name,
-              price: String(t.packagePrice),
-              priceCurrency: 'KZT',
-              availability: 'https://schema.org/InStock',
-            })),
-          ],
         },
         {
           '@type': 'FAQPage',
-          mainEntity: copy.faq.items.map((item) => ({
+          mainEntity: LANDING[locale].faq.items.map((item) => ({
             '@type': 'Question',
-            name: item.question,
+            name: item.q,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: item.answer,
+              text: item.a,
             },
           })),
         },

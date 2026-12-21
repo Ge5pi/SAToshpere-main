@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
+  /* Light palette — используется в CRM */
   --color-brand-teal: #00887A;
   --color-brand-teal-hover: #006E63;
   --color-brand-peach: #FFCCBC;
@@ -25,8 +26,12 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: #FFFFFF;
-    color: #0D2628;
+    background-color: #080808;
+    color: #F5F5F5;
+  }
+
+  body {
+    font-family: var(--font-sans);
   }
 
   #root {
@@ -36,6 +41,11 @@
 
   h1, h2, h3, h4 {
     font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: #2EE6C5;
+    color: #080808;
   }
 }
 

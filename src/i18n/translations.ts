@@ -182,9 +182,9 @@ export const TRANSLATIONS: Record<Locale, TranslationContent> = {
   ru: {
     seo: {
       htmlLang: 'ru',
-      title: 'SATosphere — Индивидуальная подготовка к Digital SAT в Казахстане',
+      title: 'SATosphere — подготовка к Digital SAT онлайн, один на один',
       description:
-        'Онлайн-подготовка к Digital SAT для 9–11 классов Казахстана. 5 лет практики, 800+ учеников, рост на 170–250 баллов. Бесплатная диагностика.',
+        'Онлайн-подготовка к Digital SAT для 9–11 классов Казахстана. 5 лет практики, 2 000+ студентов, рост на 170–250 баллов. Бесплатная диагностика.',
     },
     nav: {
       brand: 'SATosphere',
@@ -694,9 +694,9 @@ export const TRANSLATIONS: Record<Locale, TranslationContent> = {
   kz: {
     seo: {
       htmlLang: 'kk',
-      title: 'SATosphere — Қазақстанда Digital SAT емтиханына 1-де-1 жеке дайындық',
+      title: 'SATosphere — Digital SAT-қа онлайн дайындық, бір-бірден',
       description:
-        'Қазақстанның 9–11 сынып оқушыларына Digital SAT-қа онлайн дайындық. 5 жыл тәжірибе, 800+ оқушы, 170–250 ұпай өсім. Тегін диагностика.',
+        'Қазақстанның 9–11 сынып оқушыларына Digital SAT-қа онлайн дайындық. 5 жыл тәжірибе, 2 000+ студент, 170–250 ұпай өсім. Тегін диагностика.',
     },
     nav: {
       brand: 'SATosphere',
